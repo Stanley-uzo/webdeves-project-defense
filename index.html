@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vacation Rental</title>
+  <link rel="stylesheet" href="./newpro.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">STAN<span>HOTELS</span></div>
+
+  <nav>
+    <a class="" href="#">Home</a>
+    <a href="#rooms">apartment rooms</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="overlay"></div>
+
+  <div class="hero-content">
+    <!-- <p class="welcome">Welcome to Vacation Rental</p> -->
+    <h1>Book an apartment<br>for your vacation</h1>
+
+    <div class="buttons">
+      <a href="#" class="btn primary">Learn More</a>
+      <a href="#" class="btn secondary">Contact Us</a>
+    </div>
+  </div>
+
+  <div class="booking-box">
+    <form>
+      <input type="text" placeholder="Full Name">
+
+      <div class="two">
+        <input type="date" placeholder="Check-In">
+      </div>
+
+      <div class="two">
+        <select>
+          <option>Adults</option>
+          <option>1</option>
+          <option>2</option>
+          <option>3</option>
+        </select>
+
+        <select>
+          <option>Children</option>
+          <option>0</option>
+          <option>1</option>
+          <option>2</option>
+        </select>
+      </div>
+
+      <div class="two">
+        <input type="tel" placeholder="Phone number">
+        <input type="time" placeholder="Time">
+      </div>
+
+      <button>BOOK APPARTMENT NOW</button>
+    </form>
+  </div>
+</section>
+
+
+<section class="services">
+  <div class="services-container">
+
+    <div class="service-card">
+      <img src="./images/mapdirection.png" alt="Map Direction">
+      <h3>Map Direction</h3>
+      <p>
+       Find us easily using the interactive map below. Our hotel is conveniently located with quick access to major roads, public transportation, shopping centers, and popular attractions. Use the directions tool to plan the fastest route to our location
+      </p>
+      <a href="#" class="service-btn">READ MORE</a>
+    </div>
+
+    <div class="service-card">
+      <img src="./images/acomodation.jpg" alt="Accommodation Services">
+      <h3>Accomodation Services</h3>
+      <p>
+        Our rooms and apartments are designed to provide maximum comfort, relaxation, and convenience. Each unit is fully furnished with modern amenities, offering a perfect blend of style and functionality. Whether you are traveling for business or leisure, our accommodation services guarantee a comfortable and memorable stay
+      </p>
+      <a href="#" class="service-btn">READ MORE</a>
+    </div>
+
+
+    <div class="service-card">
+      <img src="./images/dinning.jpg" alt="Dinning and Restaurants">
+      <h3>Dinning and Restaurants</h3>
+      <p>
+        Treat yourself to mouth-watering meals in a relaxed and comfortable atmosphere. Our restaurant offers a wide variety of local and continental dishes, freshly prepared to give you a perfect dining experience. Start your day with a healthy breakfast, enjoy a tasty lunch, and unwind with a delicious dinner or refreshing drinks at our bar
+      </p>
+      <a href="#" class="service-btn">READ MORE</a>
+    </div>
+  </div>
+</section>
+<!-- Apartment Rooms Slider -->
+<section class="apartment-section" id="rooms">
+  <div class="container">
+    <div class="section-title text-center">
+      <h2 class="apartment-heading">Apartment Room</h2>
+    </div>
+
+    <!-- <div class="apartment-slider-wrapper">
+      <button class="slide-btn prev">&#10094;</button> -->
+
+      <div class="apartment-slider">
+        <div class="apartment-track">
+
+          <!-- Room 1 -->
+          <div class="room-card">
+            <img src="./images/ali-moradi-y8e2n6eCXmo-unsplash.jpg" alt="">
+            <div class="room-details">
+              <div class="stars">★★★★★</div>
+              <h3>Suite Room</h3>
+              <p>Max: 3 Persons</p>
+              <p>Size: 45 m2</p>
+              <p>View: Sea View</p>
+              <a href="#" class="room-btn">View Room Details</a>
+            </div>
+          </div>
+
+          <!-- Room 2 -->
+          <div class="room-card">
+            <img src="./images/linus-mimietz-p3UWyaujtQo-unsplash.jpg" alt="">
+            <div class="room-details">
+              <div class="stars">★★★★★</div>
+              <h3>Standard Room</h3>
+              <p>Max: 2 Persons</p>
+              <p>Size: 45 m2</p>
+              <p>View: Sea View</p>
+              <a href="#" class="room-btn">View Room Details</a>
+            </div>
+          </div>
+
+          <!-- Room 3 -->
+          <div class="room-card">
+            <img src="./images/ikhbale-4eUol_FVp3o-unsplash.jpg" alt="">
+            <div class="room-details">
+              <div class="stars">★★★★★</div>
+              <h3>Family Room</h3>
+              <p>Max: 4 Persons</p>
+              <p>Size: 55 m2</p>
+              <p>View: Garden View</p>
+              <a href="#" class="room-btn">View Room Details</a>
+            </div>
+          </div>
+
+          <!-- Room 4 -->
+          <div class="room-card">
+            <img src="./images/deluxe.jpg" alt="">
+            <div class="room-details">
+              <div class="stars">★★★★★</div>
+              <h3>Deluxe Room</h3>
+              <p>Max: 2 Persons</p>
+              <p>Size: 40 m2</p>
+              <p>View: Sea View</p>
+              <a href="#" class="room-btn">View Room Details</a>
+            </div>
+          </div>
+
+          <!-- Room 5 -->
+          <div class="room-card">
+            <img src="./images/tholaal-mohamed-8sKTHeGgrUM-unsplash.jpg" alt="">
+            <div class="room-details">
+              <div class="stars">★★★★★</div>
+              <h3>Executive Room</h3>
+              <p>Max: 2 Persons</p>
+              <p>Size: 60 m2</p>
+              <p>View: City View</p>
+              <a href="#" class="room-btn">View Room Details</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- <button class="slide-btn next">&#10095;</button> -->
+    </div>
+
+    <!-- Dots -->
+    <!-- <div class="slider-dots apartment-dots">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div> -->
+  </div>
+</section>
+
+
+
+
+
+    <!-- Testimonials Section -->
+<section class="testimonial-section" id="testimonials">
+  <div class="container">
+    <h2 class="section-title">Testimonials</h2>
+
+    <div class="testimonial-slider">
+      <div class="testimonial-track">
+
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card">
+          <span class="quote">“</span>
+          <p>
+           "An amazing experience from start to finish. The rooms were spotless, the food was delicious, and the staff were extremely friendly and helpful. I will definitely be coming back!"
+          </p>
+          <div class="client">
+            <img src="./images/henry dee.jfif" alt="">
+            <div>
+              <h4>Ken Bosh</h4>
+              <span>Businesswoman</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card">
+          <span class="quote">“</span>
+          <p>
+          "This hotel exceeded my expectations. The environment is calm, clean, and very comfortable. Perfect place to relax and unwind. Highly recommended!"
+          </p>
+          <div class="client">
+            <img src="./images/keen bosh.jfif" alt="">
+            <div>
+              <h4>Racky Henderson</h4>
+              <span>Father</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card">
+          <span class="quote">“</span>
+          <p>
+           "Perfect location with easy access to major attractions. The service was excellent, and the rooms were very comfortable. Truly value for money."
+          </p>
+          <div class="client">
+            <img src="./images/meg.jfif" alt="">
+            <div>
+              <h4>Henry Dee</h4>
+              <span>Businesswoman</span>
+            </div>
+          </div>
+        </div>
+
+      <!-- smooth slide -->
+        <div class="testimonial-card">
+          <span class="quote">“</span>
+          <p>
+          "The ambiance is beautiful, and the meals were absolutely delicious. It felt like a luxury experience at an affordable price. I enjoyed every moment of my stay."
+          </p>
+          <div class="client">
+            <img src="./images/woman.jfif" alt="">
+            <div>
+              <h4>Ken Bosh</h4>
+              <span>Businesswoman</span>
+            </div>
+          </div>
+        </div>
+
+         <div class="testimonial-card">
+           <span class="quote">“</span>
+          <p>
+            Far far away, behind the word mountains, far from the countries
+            Vokalia and Consonantia, there live the blind texts.
+          </p>
+          <div class="client">
+            <img src="./images/henry dee.jfif" alt="">
+            <div>
+              <h4>Racky Henderson</h4>
+              <span>Father</span>
+            </div> 
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Dots
+    <div class="slider-dots">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+  </div> -->
+</section>
+
+
+  </div>
+<section class="services" id="services">
+  <h2 style="text-align: center; margin-bottom: 20px;">SERVICES</h2>
+  <div class="offer-container">
+    
+    <!-- ROW 1 -->
+    <div class="offer-row">
+      <div class="offer-image">
+        <img src="./images/bilderboken-rlwE8f8anOc-unsplash.jpg" alt="Family Apartment">
+      </div>
+
+      <div class="offer-text">
+        <p>
+         “We provide a range of services designed to make your stay comfortable and enjoyable, including room service, laundry, hot showers, tea and coffee, and more.
+        </p>
+
+        <div class="offer-features">
+          <div class="feature">
+            <div class="feature-icon">☕</div>
+            <div>
+              <h4>Tea Coffee</h4>
+              <p>“Enjoy freshly brewed tea and coffee anytime, perfectly prepared to refresh and energize your day.</p>
+            </div>
+          </div>
+
+          <div class="feature">
+            <div class="feature-icon">🚿</div>
+            <div>
+              <h4>Hot Showers</h4>
+              <p>“Relax and refresh with our hot showers, providing comfort and a perfect start or end to your day..</p>
+            </div>
+          </div>
+
+          <div class="feature">
+            <div class="feature-icon">🧺</div>
+            <div>
+              <h4>Laundry</h4>
+              <p>“Keep your clothes fresh and clean with our convenient laundry service, available for all guests.”</p>
+            </div>
+          </div>
+
+          <div class="feature">
+            <div class="feature-icon">❄️</div>
+            <div>
+              <h4>Air Conditioning</h4>
+              <p>“Stay cool and comfortable in every room with our modern air conditioning systems.”.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ROW 2 -->
+    <div class="offer-row second-row">
+      <div class="offer-text">
+        <h2>The most recommended vacation rental</h2>
+        <p>
+         
+Our hotel is highly recommended by travelers and industry experts alike for its exceptional service, comfortable accommodations, and prime location. Whether you are here for business or leisure, we ensure every stay is memorable and enjoyable. Join the many guests who have made us their preferred choice.
+        </p>
+      </div>
+
+      <div class="offer-features">
+        <div class="feature">
+          <div class="feature-icon">📶</div>
+          <div>
+            <h4>Free Wifi</h4>
+            <p>“Stay connected with our high-speed, complimentary Wi-Fi available throughout the hotel.</p>
+          </div>
+        </div>
+
+        <div class="feature">
+          <div class="feature-icon">🍳</div>
+          <div>
+            <h4>Kitchen</h4>
+            <p>Enjoy the convenience of our fully equipped kitchen, perfect for preparing your favorite meals anytime..</p>
+          </div>
+        </div>
+
+        <div class="feature">
+          <div class="feature-icon">👔</div>
+          <div>
+            <h4>Ironing</h4>
+            <p>“Keep your clothes neat and crisp with our convenient ironing service available for all guests.”.</p>
+          </div>
+        </div>
+
+        <div class="feature">
+          <div class="feature-icon">🔐</div>
+          <div>
+            <h4>Lockers</h4>
+            <p>“Keep your belongings safe and secure with our convenient in-room lockers.”</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+<!-- ready section --><section class="cta-section">
+  <div class="cta-overlay"></div>
+
+  <div class="cta-content">
+    <h2>Ready to get started</h2>
+    <p>
+      It’s safe to book online with us! Get your dream stay in clicks or drop us
+      a line with your questions.
+    </p>
+
+    <div class="cta-buttons">
+      <a href="#" class="btn btn-primary">Book Now</a>
+      <a href="#" class="btn btn-outline">Contact Us</a>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- why choose us -->
+ <section class="why-us">
+  <div class="container">
+    <h2 class="section-title">why choose us</h2>
+    <p class="section-subtitle">
+      Experience comfort, luxury, and convenience in one perfect stay.
+    </p>
+
+    <div class="why-grid">
+      <div class="why-card">
+        <span>📍</span>
+        <h4>Prime Location</h4>
+        <p>Close to major attractions and transport hubs.</p>
+      </div>
+
+      <div class="why-card">
+        <span>💰</span>
+        <h4>Best Prices</h4>
+        <p>Affordable luxury with transparent pricing.</p>
+      </div>
+
+      <div class="why-card">
+        <span>🕒</span>
+        <h4>24/7 Support</h4>
+        <p>We’re always available to assist you.</p>
+      </div>
+
+      <div class="why-card">
+        <span>⭐</span>
+        <h4>Top Rated</h4>
+        <p>Trusted by hundreds of happy guests.</p>
+      </div>
+    </div>
+  </div>
+ </section>
+
+
+
+ <!-- gallery section -->
+
+<section class="gallery-section" id="gallery">
+  <div class="gallery-container">
+
+    <div class="gallery-header">
+      <h2>Our Gallery</h2>
+      <p>Explore moments of comfort, elegance, and unforgettable stays.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="./images/linus-mimietz-p3UWyaujtQo-unsplash.jpg" alt="Luxury Room">
+      </div>
+      <div class="gallery-item">
+        <img src="./images/gala4.jpg" alt="Luxury Room">
+      </div>
+
+      <div class="gallery-item">
+        <img src="./images/ikhbale-4eUol_FVp3o-unsplash.jpg" alt="Living Area">
+      </div>
+      <div class="gallery-item">
+        <img src="./images/gala1.jpg" alt="Living Area">
+      </div>
+
+      <div class="gallery-item tall">
+        <img src="./images/tholaal-mohamed-8sKTHeGgrUM-unsplash.jpg" alt="Balcony View">
+      </div>
+      <div class="gallery-item tall">
+        <img src="./images/gala2.jpg" alt="Balcony View">
+      </div>
+
+      <div class="gallery-item">
+        <img src="./images/ali-moradi-y8e2n6eCXmo-unsplash.jpg" alt="Bedroom">
+      </div>
+      <div class="gallery-item">
+        <img src="./images/gala3.jpg" alt="Bedroom">
+      </div>
+
+      <div class="gallery-item wide">
+        <img src="./images/sasha-kaunas-TAgGZWz6Qg8-unsplash.jpg" alt="Swimming Pool">
+      </div>
+      <!-- <div class="gallery-item wide">
+        <img src="./images/sasha-kaunas-TAgGZWz6Qg8-unsplash.jpg" alt="Swimming Pool">
+      </div> -->
+
+      <!-- <div class="gallery-item">
+        <img src="./images/ikhbale-4eUol_FVp3o-unsplash.jpg" alt="Interior Design">
+      </div> -->
+      <!-- <div class="gallery-item">
+        <img src="./images/ikhbale-4eUol_FVp3o-unsplash.jpg" alt="Interior Design">
+      </div> -->
+    
+     
+     
+     
+      
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+<!-- FOOTER SECTION -->
+
+<section id="contact" >
+  <h2 class="contact-heading">ABOUT</h2>
+ <div class="footer">
+   <div class="footer-top">
+    <div class="footer-container">
+
+      <!-- Column 1 -->
+      <div class="footer-col">
+        <h3>StanHotels</h3>
+        <p>
+          A small river named Duden flows by their place and supplies it with the necessary regelialia.
+        </p>
+        <a href="#" class="footer-link">Read more →</a>
+      </div>
+
+      <!-- Column 2 -->
+      <div class="footer-col">
+        <h3>Services</h3>
+        <ul class="footer-list">
+          <li>Map Direction</li>
+          <li>Accommodation Services</li>
+          <li>Great Experience</li>
+          <li>Perfect central location</li>
+        </ul>
+      </div>
+
+      <!-- Column 3 -->
+      <div class="footer-col">
+        <h3>Tag cloud</h3>
+        <div class="tag-cloud">
+          <span>APARTMENT</span>
+          <span>HOME</span>
+          <span>VACATION</span>
+          <span>RENTAL</span>
+          <span>RENT</span>
+          <span>HOUSE</span>
+          <span>PLACE</span>
+          <span>DRINKS</span>
+        </div>
+      </div>
+
+      <!-- Column 4 -->
+      <div class="footer-col">
+        <h3>Subscribe</h3>
+        <form class="subscribe-form">
+          <input type="email" placeholder="Enter email address">
+          <button type="submit">➤</button>
+        </form>
+
+        <h3 class="follow-title">Follow us</h3>
+        <div class="social-icons">
+          <a href="#">🐦</a>
+          <a href="#">📘</a>
+          <a href="#">📷</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+ </div>
+
+
+</section>
+
+
+
+
+
+
+<footer class="site-footer">
+  <div class="footer-container">
+
+    <div class="footer-box">
+      <h3>StanHotels</h3>
+      <p>Luxury apartments designed for comfort, relaxation, and unforgettable stays.</p>
+    </div>
+
+    <div class="footer-box">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#services">services</a></li>
+        <li><a href="#rooms">Apartments</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-box">
+      <h4>Contact</h4>
+      <p>📍 Port Harcourt, Nigeria</p>
+      <p>📞 08102590637</p>
+      <p>✉️ uzochukwustanley15@gmail.com</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <!-- <p>© 2026 Vacation Rental. All Rights Re -->
+  </div>
+</footer>
+
+
+
+
+
+
+ <script src="./script.js"></script>
